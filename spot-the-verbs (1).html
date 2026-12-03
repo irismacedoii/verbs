@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spot the Verbs</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap">
+<style>
+:root{color-scheme:light;--bg:#e2f5e9;--ink:#41524a;--muted:#7c8f85;--pink:#ffc2d9;--pink-d:#dc6f9c;--pink-l:#fff1f6;--mint:#c9efd9;--mint-d:#3f9c6f;--mint-l:#eefaf3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Quicksand',system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:780px;margin:0 auto;padding:30px 16px 70px}
+header{text-align:center;margin-bottom:22px}
+h1{font-family:'Times New Roman',Times,serif;font-weight:400;font-style:italic;font-size:3rem;line-height:1.1;margin:0;letter-spacing:2px;color:var(--pink-d)}
+header p{color:var(--muted);margin:8px 0 0}
+.card{border-radius:22px;padding:20px;margin-bottom:20px;border:2px solid var(--pink);box-shadow:0 6px 24px rgba(255,194,217,.45);background:#fff}
+h2{margin:0 0 4px;font-size:1.15rem;color:var(--pink-d)}
+.sub{margin:0 0 14px;color:var(--muted);font-size:.92rem}
+.video{position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:var(--mint-l)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tip{font-size:.88rem;color:var(--muted);margin:12px 0 0;text-align:center}
+.tip a{color:var(--mint-d);font-weight:600}
+textarea,input[type=text]{font:inherit;width:100%;padding:12px 14px;border:2px solid var(--pink);border-radius:14px;color:var(--ink);background:#fff}
+textarea{height:170px;resize:vertical}
+textarea:focus,input[type=text]:focus{outline:none;border-color:var(--pink-d)}
+button.main{font:inherit;font-weight:700;background:var(--pink);color:var(--ink);border:0;border-radius:999px;padding:12px 28px;cursor:pointer;margin:12px 6px 0 0}
+button.main:disabled{opacity:.4;cursor:not-allowed}
+button.alt{background:#fff;border:2px solid var(--pink)}
+.hint{font-size:.88rem;color:var(--muted);margin:8px 0 0}
+.count{font-weight:700;color:var(--mint-d);margin-top:10px}
+#step3{display:none}
+.sum{background:var(--pink-l);border-radius:16px;padding:12px 14px;margin-bottom:14px;font-weight:600}
+.grp{margin:18px 0 6px;font-weight:700;font-size:.95rem;display:flex;align-items:center;gap:8px}
+.grp .b{font-size:.75rem;border-radius:999px;padding:2px 10px;font-weight:700}
+.grp.f{color:var(--mint-d)}.grp.f .b{background:var(--mint);color:#24694a}
+.grp.m{color:var(--pink-d)}.grp.m .b{background:var(--pink);color:#9b2d5c}
+.v{padding:12px 0;border-bottom:1px solid var(--mint-l)}
+.v .w{font-weight:700;font-size:1.05rem;display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.v .w .t{font-size:.72rem;font-weight:700;border-radius:999px;padding:2px 9px}
+.v .w .t.ok{background:var(--mint);color:#24694a}
+.v .w .t.no{background:var(--pink);color:#9b2d5c}
+.v .w .t.you{background:var(--mint-l);color:var(--muted)}
+.v input{border-color:var(--pink)}
+.v .ck{font-size:.8rem;color:var(--mint-d);margin-top:3px;min-height:1em}
+.v .wn{font-size:.8rem;color:#8a6200;margin-top:3px;min-height:1em}
+.empty{color:var(--muted);text-align:center;margin:8px 0}
+.bar{height:12px;background:var(--mint-l);border-radius:999px;overflow:hidden;margin:10px 0 4px}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#ffd9e8,var(--pink));transition:width .25s}
+.done .fill{background:linear-gradient(90deg,#8ad9b6,var(--mint-d))}
+#msg{font-weight:700;color:var(--pink-d);margin-top:12px;min-height:1.4em}
+#paste{display:none;margin-top:10px;font-size:.85rem;height:120px}
+button.main:not(:disabled):hover{background:#ffb0cd}
+.goal{background:var(--pink-l);border:2px dashed var(--pink);border-radius:16px;padding:12px 14px;margin:0 0 14px;font-weight:600}
+label.l{display:block;font-size:.8rem;font-weight:700;color:var(--muted);margin:0 0 4px;letter-spacing:.5px}
+</style></head><body>
+<div class="wrap">
+<header>
+  <h1>Spot the Verbs</h1>
+  <p>Watch the scene, find the actions, and practice with them.</p>
+</header>
+
+<div class="card">
+  <h2>Step 1 · Watch the scene</h2>
+  <p class="sub">Watch carefully. What are the characters doing?</p>
+  <div class="video"><iframe src="https://www.youtube.com/embed/TOLP9kw8rt4?rel=0" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe></div>
+  <p class="tip">Video not showing? <a href="https://www.youtube.com/watch?v=TOLP9kw8rt4" target="_blank" rel="noopener">Open it on YouTube</a>.</p>
+</div>
+
+<div class="card">
+  <h2>Step 2 · Write the verbs you saw</h2>
+  <div class="goal">🔎 There are <b>10 verbs</b> in this scene and you need to find them! Find at least <b>5</b> to move on to the next activity.</div>
+  <p class="sub">Write every verb (action) you noticed in the scene. Use one verb per line, like <b>jump</b> or <b>sit</b>. Words with the same meaning count too!</p>
+  <textarea id="verbs" placeholder="Example:&#10;walk&#10;talk&#10;smile" aria-label="Verbs I saw"></textarea>
+  <div class="count"><span id="vc">0</span> verbs written · <span id="fc">0</span> / 10 scene verbs found</div>
+  <button class="main" id="check" type="button" disabled>Next: write sentences</button>
+  <div id="msg2" class="hint" style="color:var(--pink-d);font-weight:700"></div>
+</div>
+
+<div class="card" id="step3">
+  <h2>Step 3 · Write a sentence with each verb</h2>
+  <div class="sum" id="sum"></div>
+  <div id="groups"></div>
+  <div class="bar" id="barwrap"><div class="fill" id="fill"></div></div>
+  <div class="hint" id="prog"></div>
+</div>
+
+<div class="card" id="step4" style="display:none">
+  <h2>Step 4 · Send to your teacher</h2>
+  <p class="sub" id="sendsub"></p>
+  <label class="l" for="name">YOUR NAME</label>
+  <input type="text" id="name" placeholder="Write your name">
+  <button class="main" id="wa" type="button" disabled>Send to my teacher on WhatsApp</button>
+  <button class="main alt" id="copy" type="button">Copy</button>
+  <textarea id="paste" readonly></textarea>
+  <div id="msg"></div>
+</div>
+
+<script>
+/* ===== EDIT HERE =====
+   WHATSAPP: your number with country code, digits only
+   MIN_SENTENCE_WORDS: words each sentence needs before the student can send
+   VIDEO_VERBS: ALL the verbs of the scene, one per item, e.g. ["walk","talk","smile","open the door"].
+                The student sees the ones she missed.
+   MIN_TO_CONTINUE: how many of those verbs she must find to continue */
+const WHATSAPP="5571999298455";
+const MIN_SENTENCE_WORDS=3;
+const VIDEO_VERBS=["talk","yell","fall","kick","run","cheer","jump","throw","pull","hug"];
+const SYNONYMS={
+ talk:["speak","chat","say","converse","tell","discuss"],
+ yell:["shout","scream","cry","shriek","holler","call"],
+ fall:["drop","trip","tumble","slip","collapse"],
+ kick:["punt","boot"],
+ run:["sprint","jog","race","dash","rush","hurry"],
+ cheer:["applaud","clap","celebrate","root","encourage","rejoice"],
+ jump:["hop","leap","bounce","skip","spring"],
+ throw:["toss","hurl","fling","pitch","launch"],
+ pull:["drag","tug","yank","haul"],
+ hug:["embrace","cuddle","squeeze","hold"]
+}; // words that also count for each verb (edit freely)
+const MIN_TO_CONTINUE=5; // verbs she must find to unlock the sentences
+/* ===== END EDIT ===== */
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IRR={ran:'run',went:'go',gone:'go',ate:'eat',eaten:'eat',saw:'see',seen:'see',took:'take',taken:'take',gave:'give',given:'give',got:'get',made:'make',said:'say',came:'come',sat:'sit',stood:'stand',held:'hold',left:'leave',kept:'keep',wrote:'write',written:'write',drove:'drive',driven:'drive',spoke:'speak',spoken:'speak',fell:'fall',fallen:'fall',threw:'throw',thrown:'throw',caught:'catch',bought:'buy',brought:'bring',told:'tell',found:'find',lost:'lose',felt:'feel',met:'meet',won:'win',slept:'sleep',woke:'wake',began:'begin',begun:'begin',swam:'swim',sang:'sing',drank:'drink',flew:'fly',hid:'hide',ran:'run',knew:'know',known:'know',thought:'think',heard:'hear',paid:'pay',sent:'send',stole:'steal',broke:'break',broken:'break',chose:'choose',rode:'ride',shook:'shake',dug:'dig',hung:'hang',led:'lead',lit:'light',sold:'sell',taught:'teach',understood:'understand',wore:'wear',worn:'wear'};
+function base(x){
+ if(IRR[x])return IRR[x];
+ let r=x;
+ if(/ing$/.test(x)&&x.length>4){r=x.slice(0,-3);if(/([^aeiouy])\1$/.test(r)&&!/[lsz]\1$/.test(r))r=r.slice(0,-1)}
+ else if(/ied$/.test(x)&&x.length>4){r=x.slice(0,-3)+'y'}
+ else if(/ed$/.test(x)&&x.length>3){r=x.slice(0,-2);if(/([^aeiouy])\1$/.test(r)&&!/[lsz]\1$/.test(r))r=r.slice(0,-1)}
+ else if(/ies$/.test(x)&&x.length>4){r=x.slice(0,-3)+'y'}
+ else if(/(s|x|z|ch|sh|o)es$/.test(x)){r=x.slice(0,-2)}
+ else if(/[^s]s$/.test(x)){r=x.slice(0,-1)}
+ return r;
+}
+function key(v){
+ const t=v.toLowerCase().replace(/[^a-z' -]/g,'').trim().split(/\s+/).filter(Boolean);
+ if(!t.length)return '';
+ t[0]=base(t[0]).replace(/e$/,'');
+ return t.join(' ');
+}
+function wordCount(t){return t.trim()?t.trim().split(/\s+/).filter(w=>/[A-Za-z0-9À-ÿ]/.test(w)).length:0}
+function typed(){
+ const seen=new Set(),out=[];
+ $('verbs').value.split(/[\n,;]+/).map(x=>x.trim()).filter(Boolean).forEach(v=>{const k=key(v);if(k&&!seen.has(k)){seen.add(k);out.push({text:v,k})}});
+ return out;
+}
+function save(){try{localStorage.setItem('verbs_draft',JSON.stringify({v:$('verbs').value,s:SENT,n:$('name').value}))}catch(e){}}
+let SENT={},items=[]; // items: {text,k,kind:'found'|'own'|'missed'}
+const first=k=>k.split(' ')[0];
+const alts=v=>{const a=new Set([first(key(v))]);(SYNONYMS[v]||[]).forEach(x=>a.add(first(key(x))));return a};
+const hits=(mf,v)=>[...alts(v)].some(a=>mf.has(a));
+function matched(){const mf=new Set(typed().map(m=>first(m.k)));return VIDEO_VERBS.filter(v=>hits(mf,v)).length}
+function updateGate(){
+ const n=matched(),tot=VIDEO_VERBS.length;
+ $('vc').textContent=typed().length;$('fc').textContent=n;
+ $('check').disabled=n<MIN_TO_CONTINUE;
+ $('msg2').textContent=n>=tot?'🎉 Amazing! You found all '+tot+' verbs!':n>=MIN_TO_CONTINUE?'Great! You can move on now. Can you find all '+tot+'? ✿':'Find at least '+MIN_TO_CONTINUE+' verbs to move on ('+(MIN_TO_CONTINUE-n)+' more) ✿';
+}
+$('verbs').addEventListener('input',()=>{updateGate();save()});
+$('name').addEventListener('input',save);
+
+function build(){
+ const mine=typed(),list=VIDEO_VERBS.map(v=>({text:v,k:key(v)}));
+ const listKeys=new Set(list.map(x=>x.k)),mineKeys=new Set(mine.map(x=>x.k));
+ items=[];
+ const allAlts=new Set();VIDEO_VERBS.forEach(v=>alts(v).forEach(a=>allAlts.add(a)));const mineFirst=new Set(mine.map(m=>first(m.k)));
+ mine.forEach(m=>items.push({text:m.text,k:m.k,kind:allAlts.has(first(m.k))?'found':'own'}));
+ list.forEach(l=>{if(!hits(mineFirst,l.text))items.push({text:l.text,k:l.k,kind:'missed'})});
+}
+function showStep3(){
+ const mine=typed();
+ if(matched()<MIN_TO_CONTINUE){updateGate();return}
+ build();
+ const found=matched(),own=items.filter(i=>i.kind==='own').length,missed=items.filter(i=>i.kind==='missed').length;
+ const total=VIDEO_VERBS.length;
+ $('sum').textContent=total
+  ? 'You found '+found+' of '+total+' verbs from the scene'+(own?' (and '+own+' more of your own)':'')+'. Now write a sentence with every verb below!'
+  : 'Great! You wrote '+mine.length+' verb'+(mine.length===1?'':'s')+'. Now write a sentence with each one. Your teacher will add the rest of the verbs soon.';
+ const g=$('groups');g.innerHTML='';
+ function group(cls,title,badge,kind,tag,tagCls){
+  const arr=items.filter(i=>kind.includes(i.kind));
+  if(!arr.length)return;
+  const h=document.createElement('div');h.className='grp '+cls;h.innerHTML=esc(title)+' <span class="b">'+arr.length+'</span>';g.appendChild(h);
+  arr.forEach(it=>g.appendChild(row(it,it.kind==='found'?['✓ you found it','ok']:it.kind==='own'?['your verb','you']:['new verb','no'])));
+ }
+ group('f','Verbs you wrote','','found,own'.split(','));
+ group('m','Verbs you missed','', ['missed']);
+ if(!total){const n=document.createElement('p');n.className='empty';n.textContent='More verbs from the scene will appear here soon ✿';g.appendChild(n)}
+ $('step3').style.display='block';$('step4').style.display='block';
+ refresh();save();
+ $('step3').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function row(it,tag){
+ const d=document.createElement('div');d.className='v';
+ const w=document.createElement('div');w.className='w';
+ w.innerHTML='<span>'+esc(it.text)+'</span><span class="t '+tag[1]+'">'+tag[0]+'</span>';
+ const inp=document.createElement('input');inp.type='text';inp.placeholder='Write a sentence with “'+it.text+'”';inp.value=SENT[it.k]||'';inp.setAttribute('aria-label','Sentence with '+it.text);
+ const ck=document.createElement('div');ck.className='ck';const wn=document.createElement('div');wn.className='wn';
+ inp.oninput=()=>{SENT[it.k]=inp.value;wn.textContent='';refresh();save()};
+ inp.onblur=()=>{
+  const t=inp.value.trim();
+  if(t&&wordCount(t)<MIN_SENTENCE_WORDS)wn.textContent='Write a full sentence (at least '+MIN_SENTENCE_WORDS+' words) ✿';
+  else if(t){const ws=t.toLowerCase().replace(/[^a-z' -]/g,' ').split(/\s+/).map(x=>key(x));const first=it.k.split(' ')[0];if(!ws.includes(first))wn.textContent='Check: does your sentence use “'+it.text+'”?'}
+ };
+ d.appendChild(w);d.appendChild(inp);d.appendChild(wn);return d;
+}
+function doneCount(){return items.filter(i=>wordCount(SENT[i.k]||'')>=MIN_SENTENCE_WORDS).length}
+function refresh(){
+ const n=doneCount(),t=items.length,ok=t>0&&n===t;
+ $('fill').style.width=(t?n/t*100:0)+'%';
+ $('barwrap').parentElement.classList.toggle('done',ok);
+ $('prog').textContent='Sentences: '+n+' / '+t+(ok?' 🎉 All done!':'');
+ $('wa').disabled=!ok;
+ $('sendsub').textContent=ok?'Great job! You wrote a sentence for every verb. You can send it now.':'You can send it when you write a sentence for every verb ('+(t-n)+' left).';
+}
+$('check').onclick=showStep3;
+
+function message(){
+ const name=($('name').value||'').trim()||'Student';
+ const f=items.filter(i=>i.kind==='found').map(i=>i.text),o=items.filter(i=>i.kind==='own').map(i=>i.text),m=items.filter(i=>i.kind==='missed').map(i=>i.text);
+ let t='Spot the verbs - '+name+'\n\n';
+ if(VIDEO_VERBS.length)t+='Found: '+(f.join(', ')||'-')+'\n';
+ t+='Her own verbs: '+(o.join(', ')||'-')+'\n';
+ if(VIDEO_VERBS.length)t+='Missed: '+(m.join(', ')||'-')+'\n';
+ t+='\n'+items.map((i,n)=>(n+1)+') '+i.text+'\n    '+(SENT[i.k]||'-').trim()).join('\n');
+ return t;
+}
+$('wa').onclick=()=>{
+ if(!items.length||doneCount()<items.length){$('msg').textContent='Write a sentence for every verb first ✿';return}
+ $('msg').textContent='WhatsApp is opening. If the message looks cut off, use “Copy” and paste it ✿';
+ window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(message()),'_blank');
+};
+$('copy').onclick=async()=>{
+ if(!items.length){$('msg').textContent='Write some verbs first ✿';return}
+ const t=message(),ta=$('paste');
+ try{await navigator.clipboard.writeText(t);$('msg').textContent='Copied! ✿';ta.style.display='none'}
+ catch(e){ta.value=t;ta.style.display='block';ta.select();$('msg').textContent='Select all the text below and copy it ✿'}
+};
+try{
+ const d=JSON.parse(localStorage.getItem('verbs_draft')||'null');
+ if(d){$('verbs').value=d.v||'';SENT=d.s||{};$('name').value=d.n||'';updateGate()}
+}catch(e){}
+updateGate();
+</script>
+</div></body></html>
